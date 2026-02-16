@@ -1,0 +1,41 @@
+# ===== Maven =====
+target/
+*.log
+
+# ===== Java =====
+*.class
+*.jar
+*.war
+*.ear
+
+# ===== Eclipse =====
+.project
+.classpath
+.settings/
+.metadata/
+.recommenders/
+bin/
+
+# ===== IntelliJ (safe to include) =====
+.idea/
+*.iml
+*.iws
+
+# ===== VS Code (safe to include) =====
+.vscode/
+
+# ===== OS files =====
+.DS_Store
+Thumbs.db
+
+# ===== Playwright =====
+playwright-report/
+test-results/
+
+# ===== Logs & temp =====
+logs/
+tmp/
+*.tmp
+
+# ===== Environment / secrets =====
+.env
